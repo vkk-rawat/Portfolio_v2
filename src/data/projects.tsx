@@ -203,7 +203,7 @@ const projects: Project[] = [
     src: "/assets/projects-screenshots/portfolio/landing.png",
     screenshots: ["1.png"],
     live: "https://vivekrawat.me",
-    github: "https://github.com/vkk-rawat/3d-portfolio",
+    github: "https://github.com/vkk-rawat/Portfolio_v2",
     skills: {
       frontend: [
         PROJECT_SKILLS.ts,
