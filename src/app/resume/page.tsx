@@ -3,7 +3,7 @@ import { redirect } from "next/navigation";
 export const metadata = {
   title: "Résumé | Vivek Rawat",
   description:
-    "Résumé of Vivek Rawat — Senior Full-Stack Engineer. View online or download the PDF.",
+    "Résumé of Vivek Rawat — AI Full Stack Developer. View online or download the PDF.",
 };
 
 export default function ResumePage() {
