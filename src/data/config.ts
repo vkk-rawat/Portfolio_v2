@@ -1,5 +1,5 @@
 const config = {
-  title: "Vivek Rawat | AI Engineer & ML Researcher",
+  title: "Vivek Rawat | AI Full Stack Developer",
 
   description: {
     long: "Explore the portfolio of Vivek Rawat, an AI Engineer specializing in machine learning, deep learning, LLM post-training, and Generative AI. Discover projects involving Vision Transformers, GPT-2, Vision-Language Models, LaTeX OCR, and Retrieval-Augmented Generation. Experienced in LLM evaluation, dataset curation, model fine-tuning, and AI engineering workflows. Passionate about building intelligent systems and applying AI to real-world problems.",
