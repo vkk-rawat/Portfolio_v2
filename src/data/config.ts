@@ -2,15 +2,16 @@ const config = {
   title: "Vivek Rawat | AI Full Stack Developer",
 
   description: {
-    long: "Explore the portfolio of Vivek Rawat, an AI Engineer specializing in machine learning, deep learning, LLM post-training, and Generative AI. Discover projects involving Vision Transformers, GPT-2, Vision-Language Models, LaTeX OCR, and Retrieval-Augmented Generation. Experienced in LLM evaluation, dataset curation, model fine-tuning, and AI engineering workflows. Passionate about building intelligent systems and applying AI to real-world problems.",
+    long: "Explore the portfolio of Vivek Rawat, an AI Full Stack Developer specializing in machine learning, deep learning, LLM post-training, and Generative AI. Discover projects involving Vision Transformers, GPT-2, Vision-Language Models, LaTeX OCR, and Retrieval-Augmented Generation. Experienced in LLM evaluation, dataset curation, model fine-tuning, and AI engineering workflows. Passionate about building intelligent systems and applying AI to real-world problems.",
 
     short:
-      "Vivek Rawat is an AI Engineer specializing in machine learning, LLM post-training, Generative AI, RAG systems, and Vision-Language Models.",
+      "Vivek Rawat is an AI Full Stack Developer specializing in machine learning, LLM post-training, Generative AI, RAG systems, and Vision-Language Models.",
   },
 
   keywords: [
     "Vivek Rawat",
-    "AI Engineer",
+    "AI Full Stack Developer",
+    "Full Stack Developer",
     "Machine Learning Engineer",
     "Artificial Intelligence",
     "Deep Learning",
